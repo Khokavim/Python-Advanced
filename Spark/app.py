@@ -1,5 +1,7 @@
 ## Spark Application - execute with spark-submit
 ## Imports
+import utils.transport
+import utils.session
 import csv
 import matplotlib.pyplot as plt
 from datetime import datetime
